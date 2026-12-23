@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz – WinKeeper</title>
+<meta name="author" content="Elospeed">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://elospeed.github.io/de/winkeeper-datenschutz.html">
+<link rel="alternate" hreflang="en" href="https://elospeed.github.io/winkeeper-privacy.html">
+<link rel="alternate" hreflang="de" href="https://elospeed.github.io/de/winkeeper-datenschutz.html">
+<meta name="theme-color" content="#121315">
+<link rel="icon" type="image/png" href="../img/icon-192.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main><div class="wrap">
+<p><a href="winkeeper-datenschutz.html" hreflang="de">Deutsch</a> · <a href="../winkeeper-privacy.html" hreflang="en">English</a></p>
+<h1>Datenschutz bei WinKeeper</h1>
+<p><strong>Kurz gesagt:</strong> WinKeeper arbeitet nur auf Ihrem PC. Es gibt kein Konto, keine Werbung, keine Telemetrie und keine Statistik über Ihre Nutzung.</p>
+<p>Gilt für WinKeeper ab 0.10. Stand: 22. Dezember 2026.</p>
+
+<h2>Was WinKeeper auf Ihrem PC speichert</h2>
+<p>Alles liegt im Ordner <code>%LOCALAPPDATA%\Elospeed\WinKeeper</code>:</p>
+<ul>
+<li><strong>Einstellungen</strong> (WinKeeper.ini): Ihre Auswahl, zum Beispiel Sprache, Modus, gesperrte Programme, automatische Wartung, Ergebnis der letzten Prüfung.</li>
+<li><strong>Protokolle</strong> (Ordner <code>logs</code>): pro Programmstart eine Textdatei mit den Schritten und Fehlern. Es bleiben die letzten 30, dazu die letzten 10 mit Fehlern; ältere löscht WinKeeper selbst.</li>
+</ul>
+<p>Nichts davon schickt WinKeeper irgendwohin.</p>
+
+<h2>Zugriffe aufs Internet</h2>
+<ul>
+<li><strong>Neue WinKeeper-Version:</strong> WinKeeper fragt bei GitHub (api.github.com) nach dem neuesten Release. Abschalten können Sie das im MENÜ («Automatische Suche nach neuen Versionen ausschalten»). Ein Update wird nur geladen, wenn Sie es installieren, und mit seiner SHA-256-Prüfsumme kontrolliert.</li>
+<li><strong>Programm-Updates:</strong> WinKeeper nutzt dafür winget, das Paketprogramm von Windows. winget lädt Paketlisten und Installationsdateien von Microsoft und von den Herstellern der Programme.</li>
+<li><strong>Windows-Funktionen:</strong> Windows Update, der Microsoft Store und Microsoft Defender verbinden sich nach den Regeln von Microsoft. WinKeeper stösst sie nur an.</li>
+</ul>
+<p>Bei diesen Abrufen sehen GitHub, Microsoft und die Hersteller die üblichen Verbindungsdaten (zum Beispiel Ihre IP-Adresse), wie bei jedem Download. Es gelten deren Datenschutzerklärungen. WinKeeper schickt keine Dateien, keine Dateinamen und keine Daten über Ihren PC mit.</p>
+<p>Die Knöpfe und Links (zum Beispiel «Kaffee spendieren» oder diese Seite) öffnen nur Ihren Browser, wenn Sie sie anklicken.</p>
+
+<h2>Telemetrie und Dritte</h2>
+<p>WinKeeper hat keine Telemetrie, keine Auswertung, keine Werbung und kein Tracking. Andere Stellen, die Ihre Daten verarbeiten, gibt es nicht.</p>
+
+<h2>Fehlerberichte</h2>
+<p>Nichts wird automatisch gesendet. Wählen Sie «Fehlerbericht erstellen», legt WinKeeper eine ZIP-Datei mit Protokollen auf den Desktop. Benutzername, Computername, Benutzer-SID und persönliche Pfade sind darin durch Platzhalter ersetzt. Danach öffnet WinKeeper Ihr eigenes Mailprogramm mit der Empfängeradresse und der ZIP-Datei im Anhang. Sie sehen alles und entscheiden selbst, ob Sie die Mail senden. Ein Bericht dient nur dazu, den Fehler zu beheben, wird nicht weitergegeben und gelöscht, sobald der Fehler gelöst ist.</p>
+
+<h2>Aufbewahren und Löschen</h2>
+<ul>
+<li>Protokolle: WinKeeper räumt sie selbst auf (siehe oben).</li>
+<li>Einstellungen bleiben, bis Sie den Ordner <code>%LOCALAPPDATA%\Elospeed\WinKeeper</code> löschen.</li>
+</ul>
+
+<h2>Diese Webseite</h2>
+<p>Besuche werden anonym mit <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a> gezählt: keine Cookies, keine persönlichen Daten, kein seitenübergreifendes Tracking. Die Seiten liegen bei GitHub Pages.</p>
+
+<h2>Kontakt</h2>
+<p>Fragen zum Datenschutz: bitte über das Kontaktformular auf <a href="https://elospeed.ch">elospeed.ch</a> (Link «Kontakt» unten auf jeder Seite).</p>
+</div></main>
+<footer><div class="wrap">
+  <p>© Elospeed · <a href="https://elospeed.github.io/de/">Weitere Tools von Elospeed</a></p>
+</div></footer>
+<script data-goatcounter="https://elospeed.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

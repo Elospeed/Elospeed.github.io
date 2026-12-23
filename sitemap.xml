@@ -12,4 +12,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://elospeed.github.io/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://elospeed.github.io/de/"/>
   </url>
+  <url>
+    <loc>https://elospeed.github.io/winkeeper-privacy.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elospeed.github.io/winkeeper-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://elospeed.github.io/de/winkeeper-datenschutz.html"/>
+  </url>
+  <url>
+    <loc>https://elospeed.github.io/de/winkeeper-datenschutz.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elospeed.github.io/winkeeper-privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://elospeed.github.io/de/winkeeper-datenschutz.html"/>
+  </url>
 </urlset>

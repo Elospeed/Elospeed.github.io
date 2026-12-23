@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy – WinKeeper</title>
+<meta name="author" content="Elospeed">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://elospeed.github.io/winkeeper-privacy.html">
+<link rel="alternate" hreflang="en" href="https://elospeed.github.io/winkeeper-privacy.html">
+<link rel="alternate" hreflang="de" href="https://elospeed.github.io/de/winkeeper-datenschutz.html">
+<meta name="theme-color" content="#121315">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main><div class="wrap">
+<p><a href="de/winkeeper-datenschutz.html" hreflang="de">Deutsch</a> · <a href="winkeeper-privacy.html" hreflang="en">English</a></p>
+<h1>Privacy at WinKeeper</h1>
+<p><strong>In short:</strong> WinKeeper works only on your PC. There is no account, no advertising, no telemetry and no usage statistics.</p>
+<p>Applies to WinKeeper 0.10 and later. Last updated: 22 December 2026.</p>
+
+<h2>What WinKeeper stores on your PC</h2>
+<p>Everything is in the folder <code>%LOCALAPPDATA%\Elospeed\WinKeeper</code>:</p>
+<ul>
+<li><strong>Settings</strong> (WinKeeper.ini): your choices, for example language, mode, blocked programs, automatic maintenance, result of the last check.</li>
+<li><strong>Logs</strong> (folder <code>logs</code>): one text file per start with the steps and errors. The last 30 are kept, plus the last 10 with errors; WinKeeper deletes older ones itself.</li>
+</ul>
+<p>WinKeeper sends none of this anywhere.</p>
+
+<h2>Internet access</h2>
+<ul>
+<li><strong>New WinKeeper version:</strong> WinKeeper asks GitHub (api.github.com) for the latest release. You can turn this off in the MENU ("Turn off automatic check for new versions"). An update is only downloaded when you install it, and it is checked against its SHA-256 checksum.</li>
+<li><strong>Program updates:</strong> WinKeeper uses winget, the Windows package manager. winget downloads package lists and installers from Microsoft and from the program vendors.</li>
+<li><strong>Windows features:</strong> Windows Update, the Microsoft Store and Microsoft Defender connect under Microsoft's rules. WinKeeper only starts them.</li>
+</ul>
+<p>For these downloads, GitHub, Microsoft and the vendors see the usual connection data (for example your IP address), as with any download. Their privacy policies apply. WinKeeper sends no files, no file names and no data about your PC.</p>
+<p>Buttons and links (for example "Buy me a coffee" or this page) only open your browser when you click them.</p>
+
+<h2>Telemetry and third parties</h2>
+<p>WinKeeper has no telemetry, no analytics, no advertising and no tracking. No one else processes your data.</p>
+
+<h2>Error reports</h2>
+<p>Nothing is sent automatically. If you choose "Create error report", WinKeeper puts a ZIP file with logs on your desktop. User name, computer name, user SID and personal paths are replaced by placeholders. WinKeeper then opens your own mail program with the recipient address and the ZIP file attached. You see everything and decide yourself whether to send the mail. A report is used only to fix the bug, is not passed on and is deleted once the bug is solved.</p>
+
+<h2>Keeping and deleting</h2>
+<ul>
+<li>Logs: WinKeeper cleans them up itself (see above).</li>
+<li>Settings stay until you delete the folder <code>%LOCALAPPDATA%\Elospeed\WinKeeper</code>.</li>
+</ul>
+
+<h2>This website</h2>
+<p>Visits are counted anonymously with <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>: no cookies, no personal data, no cross-site tracking. The pages are hosted on GitHub Pages.</p>
+
+<h2>Contact</h2>
+<p>Privacy questions: please use the contact form on <a href="https://elospeed.ch">elospeed.ch</a> (link “Contact” at the bottom of every page).</p>
+</div></main>
+<footer><div class="wrap">
+  <p>© Elospeed · <a href="https://elospeed.github.io/">More tools by Elospeed</a></p>
+</div></footer>
+<script data-goatcounter="https://elospeed.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
